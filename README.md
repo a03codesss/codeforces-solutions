@@ -8,3 +8,4 @@ Solving one problem a day in C++.
 | 2 | 30-11-2026 | 71A Way Too Long Words | 800 | strings, length, indexing | 1 | [71A_way_too_long_words.cpp](71A_way_too_long_words.cpp) |
 | 3 | 01-12-2026 | 231A Team | 800 | implementation, counting | 1 | [231A_team.cpp](231A_team.cpp) |
 | 4 | 02-12-2026 | 282A Bit++ | 800 | strings, counting | 1 | [282A_bit++.cpp](282A_bit++.cpp) |
+| 5 | 03-12-2026 | 158A Next Round | 800 | arrays, loops, edge case | 1 | [158A_next_round.cpp](158A_next_round.cpp) |
