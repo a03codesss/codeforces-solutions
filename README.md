@@ -9,3 +9,4 @@ Solving one problem a day in C++.
 | 3 | 01-12-2026 | 231A Team | 800 | implementation, counting | 1 | [231A_team.cpp](231A_team.cpp) |
 | 4 | 02-12-2026 | 282A Bit++ | 800 | strings, counting | 1 | [282A_bit++.cpp](282A_bit++.cpp) |
 | 5 | 03-12-2026 | 158A Next Round | 800 | arrays, loops, edge case | 1 | [158A_next_round.cpp](158A_next_round.cpp) |
+| 6 | 04-12-2026 | 50A Domino Piling | 800 | math, implementation | 1 | [50A_domino_piling.cpp](50A_domino_piling.cpp) |
