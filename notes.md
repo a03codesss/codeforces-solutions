@@ -25,3 +25,13 @@
 - Non-increasing allows ties; strictly decreasing does not.
 - Score 0 never advances. Test the all-zero case.
 - Always write `int count = 0;`.
+
+## 50A Domino Piling 
+-Worked out small cases by hand and spotted the pattern: floor(M*N/2)
+-Each domino covers 2 squares, the board has M * N squares. If the count is odd, one square is left over.
+- Integer division in C++ already drops the decimal: `m * n / 2` is enough.
+- `floor` only does something on a decimal: use `m * n / 2.0`, then `floor`.
+- `floor` is in `<cmath>` and returns a `double`, so cast back with `(int)` before printing.
+- Typecast `(int)x` converts to int and drops the decimal part (no rounding): `(int)3.99` is 3.
+- `7 / 2` is 3 and `7 / 2.0` is 3.5. If either side is a decimal, the division is a decimal division.
+- Prefer the simplest correct solution: integers only when the problem allows it.
