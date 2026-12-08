@@ -36,7 +36,7 @@
 - `7 / 2` is 3 and `7 / 2.0` is 3.5. If either side is a decimal, the division is a decimal division.
 - Prefer the simplest correct solution: integers only when the problem allows it.
 
-## 112A: Solution without STL algorithms, and complexity
+## 112A Petya and Strings: Solution without STL algorithms, and complexity
 - Both strings have the same length (guaranteed), so one `n` works for both.
 - `return 0` inside the loop ends the program as soon as the answer is known.
 - Reaching the line after the loop means every position matched, so the answer is 0.
