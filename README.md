@@ -10,3 +10,4 @@ Solving one problem a day in C++.
 | 4 | 02-12-2026 | 282A Bit++ | 800 | strings, counting | 1 | [282A_bit++.cpp](282A_bit++.cpp) |
 | 5 | 03-12-2026 | 158A Next Round | 800 | arrays, loops, edge case | 1 | [158A_next_round.cpp](158A_next_round.cpp) |
 | 6 | 04-12-2026 | 50A Domino Piling | 800 | math, implementation | 1 | [50A_domino_piling.cpp](50A_domino_piling.cpp) |
+| 7 | 08-12-2026 | 112A Petya and Strings | 800 | STL, strings, case conversion | 1 | [112A_petya_and_strings.cpp](112A_petya_and_strings.cpp)
