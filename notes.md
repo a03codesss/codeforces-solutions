@@ -35,3 +35,52 @@
 - Typecast `(int)x` converts to int and drops the decimal part (no rounding): `(int)3.99` is 3.
 - `7 / 2` is 3 and `7 / 2.0` is 3.5. If either side is a decimal, the division is a decimal division.
 - Prefer the simplest correct solution: integers only when the problem allows it.
+
+## 112A: Solution without STL algorithms, and complexity
+- Both strings have the same length (guaranteed), so one `n` works for both.
+- `return 0` inside the loop ends the program as soon as the answer is known.
+- Reaching the line after the loop means every position matched, so the answer is 0.
+- `string` itself is still part of the standard library. "No STL" here means no `transform`, no `tolower` and no string `<`.
+
+**Complexity (n = length of each string)**
+- Lowercasing: one pass over each string, about 2n steps, so O(n).
+- Comparing: at most one pass, up to n steps, so O(n).
+- Total time: O(n), the same for both versions.
+- Extra space: O(1), since both strings are changed in place.
+- The `transform` version is also O(n): it is the same loop written inside the library.
+- `a < b` on strings is O(n) in the worst case, because it walks through positions until the first difference.
+
+**How the STL affects complexity**
+- It doesn't change the big-O. It changes how much code I write and how easy it is to read.
+- Here n <= 100, so any approach runs instantly.
+- Passing strings by value to a function (`int f(string s1, string s2)`) copies them, which costs O(n) extra time and space. Using `const string& s1` avoids the copy.
+- Library functions are well tested and often slightly faster by a constant factor, but the growth rate is the same.
+
+**Which to use**
+- Learning: write the plain loop first, so I know what `tolower`, `transform` and `<` do underneath.
+- Contests: the STL version, because it is shorter and has fewer chances for typos.
+
+**Plain loop solution (no `transform`)**
+
+#include <iostram>
+#include <string>
+#include <cctype>
+
+using namespace std;
+
+int main()
+{ 
+ string s1, s2;
+ cin >> s1 >> s2;
+//Transforming into lowercase for comparison
+ for(int i = 0; i < s1.length(); ++i)
+{
+  s1[i] = tolower(s1[i]);
+  s2[i] = tolower9s2[i]);
+}
+ 
+ if(s1 < s2) cout << -1 << "\n";
+ else if(s1 == s2) cout << 0 << "\n";
+ else cout << 1 << "\n";
+ return 0;
+}
