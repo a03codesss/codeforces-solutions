@@ -84,3 +84,53 @@ int main()
  else cout << 1 << "\n";
  return 0;
 }
+
+## 1A Theatre Square (rating 1000, math)
+
+**Problem idea**
+- Cover an n x m rectangle with a x a square tiles. Tiles can't be cut, and they may stick out past the edges.
+- Tiles along side n = ceil(n / a), along side m = ceil(m / a). Answer = product of the two.
+- Each side is rounded up separately. Writing ceil(n*m / (a*a)) is wrong, because tiles don't share leftovers across rows.
+
+**Integer division gives the floor**
+- In C++, int / int drops the decimal part, so it rounds down: 7 / 2 = 3, not 3.5.
+- For tiles I need the ceiling (round up), since a leftover strip still needs a whole tile.
+
+**How to get the ceiling with integers**
+- Formula: ceil(x / a) = (x + a - 1) / a
+- Dividing by a, the remainder can be 0, 1, ..., a - 1. So the largest possible remainder is a - 1.
+- Adding a - 1 before dividing:
+  - if there is any leftover (remainder 1 to a - 1), the sum reaches or passes the next multiple of a, so the result rounds up;
+  - if there is no leftover (remainder 0), the sum stays below the next multiple, so the result doesn't change.
+- Adding a full a (instead of a - 1) would be wrong: an exact fit would round up by one.
+- Example (a = 4): (8 + 3) / 4 = 2, (9 + 3) / 4 = 3, (11 + 3) / 4 = 3, (12 + 3) / 4 = 3.
+- Plain-steps version: tiles = x / a; if (x % a != 0) tiles++;
+
+**Why ceil(m / a) fails with integers**
+- m / a is integer division, so the decimal is already gone before ceil sees it.
+- Using ceil((double)m / a) is also unsafe here: a double keeps only about 15 to 16 exact digits, and the answer can reach 10^18.
+- cout may also print a large double in scientific notation (like 1e+18), which Codeforces rejects.
+
+**Why long long**
+- Constraints: 1 <= n, m, a <= 10^9.
+- int holds up to about 2.1 x 10^9, and the largest answer is about (10^9) x (10^9) = 10^18.
+- long long holds up to about 9.2 x 10^18, so the answer fits.
+- Use long long for n, m, a and the tile counts, not just the final result. If tilesAlongN and tilesAlongM were int, the multiplication would overflow before it is stored.
+- Rule: when two values up to 10^9 are multiplied, use long long.
+
+**Complexity**
+- Time O(1), space O(1): only a few arithmetic operations.
+
+**Edge cases tested**
+- a = 1: answer is n * m (6 6 1 gives 36).
+- a bigger than both sides: answer is 1 (3 3 10 gives 1).
+- Exact fit: no extra tile (8 8 4 gives 4).
+- Maximum input: 1000000000 1000000000 1 gives 1000000000000000000.
+
+**Mistakes I made**
+- Wrote <maths> instead of <cmath>.
+- Used ceil(m / a), which rounds nothing because the division was already integer division.
+
+**Other learnings**
+- Test the smallest and largest inputs, since overflow only shows up at the maximum.
+- Sample 1: 6 6 4 gives 4.
