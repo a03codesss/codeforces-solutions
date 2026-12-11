@@ -62,28 +62,31 @@
 
 **Plain loop solution (no `transform`)**
 
-#include <iostram>
+```cpp
+#include <iostream>
 #include <string>
 #include <cctype>
-
 using namespace std;
 
 int main()
-{ 
- string s1, s2;
- cin >> s1 >> s2;
-//Transforming into lowercase for comparison
- for(int i = 0; i < s1.length(); ++i)
 {
-  s1[i] = tolower(s1[i]);
-  s2[i] = tolower9s2[i]);
+    string s1, s2;
+    cin >> s1 >> s2;
+
+    // Transforming into lowercase for comparison
+    for (int i = 0; i < s1.length(); ++i)
+    {
+        s1[i] = tolower(s1[i]);
+        s2[i] = tolower(s2[i]);
+    }
+
+    if (s1 < s2) cout << -1 << "\n";
+    else if (s1 == s2) cout << 0 << "\n";
+    else cout << 1 << "\n";
+    return 0;
 }
- 
- if(s1 < s2) cout << -1 << "\n";
- else if(s1 == s2) cout << 0 << "\n";
- else cout << 1 << "\n";
- return 0;
-}
+```
+
 
 ## 1A Theatre Square (rating 1000, math)
 
