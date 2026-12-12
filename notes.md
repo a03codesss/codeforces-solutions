@@ -137,3 +137,10 @@ int main()
 **Other learnings**
 - Test the smallest and largest inputs, since overflow only shows up at the maximum.
 - Sample 1: 6 6 4 gives 4.
+
+## 263A: Beautiful Matrix ( cstdlib, cmath and abs)
+- `<cstdlib>`: general utilities. Gives `abs` for integers.
+- `<cmath>`: math functions: `abs` (also for decimals), `floor`, `ceil`, `sqrt`, `pow`.
+- `abs(x)` removes the sign: `abs(-5)` is 5.
+- Both headers are C++ standard library, not the STL.
+- Not `<maths>`: the header is spelt `<cmath>`.
