@@ -13,3 +13,5 @@ Solving one problem a day in C++.
 | 7 | 08-12-2026 | 112A Petya and Strings | 800 | STL, strings, case conversion | 1 | [112A_petya_and_strings.cpp](112A_petya_and_strings.cpp)
 | 8 | 11- 12-2026 | 1A Theatre Square | 1000 | math, ceiling division | 1 | [1A_theatre_square.cpp](1A_theatre_square.cpp) |
 | 9 | 12-12-2026 | 263A Beautiful Matrix | 800 | math, abs | 1 | [263A_beautiful_matrix.cpp](263A_beautiful_matrix.cpp) |
+| 10 | 14-12-2026 | 677A Vanya and Fence | 800 | math, tertiary operator | 1 | [677A_vanya_and_fence.cpp](677A_vanya_and_fence.cpp) |
+
