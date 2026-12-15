@@ -145,6 +145,6 @@ int main()
 - Both headers are C++ standard library, not the STL.
 - Not `<maths>`: the header is spelt `<cmath>`.
 
-##546A: Soldier And Banana
+## 546A: Soldier And Banana
 - unsigned range of int in C++ is 2B(16bits) : 0 to 65535
 - so it is consistent to use long long throughout when there are multiple products with multiple data types 
