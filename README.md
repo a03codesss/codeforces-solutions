@@ -15,4 +15,4 @@ Solving one problem a day in C++.
 | 9 | 12-12-2026 | 263A Beautiful Matrix | 800 | math, abs | 1 | [263A_beautiful_matrix.cpp](263A_beautiful_matrix.cpp) |
 | 10 | 14-12-2026 | 677A Vanya and Fence | 800 | math, tertiary operator | 1 | [677A_vanya_and_fence.cpp](677A_vanya_and_fence.cpp) |
 | 11 | 15-12-2026 | 546A Soldier and Banana | 800 | math, implementation, tertiary operator | 1 | 800 | [546A_soldier_and_banana.cpp](546A_soldier_and_banana) |
-
+| 12 | 16-12-2026 | 255A Stones on the Table | 800 | math, STL, implementation | 1 | 800 | [266A_stones_on_the_table.cpp](266A_stones_on_the_table.cpp) |

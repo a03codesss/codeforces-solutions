@@ -148,3 +148,10 @@ int main()
 ## 546A: Soldier And Banana
 - unsigned range of int in C++ is 2B(16bits) : 0 to 65535
 - so it is consistent to use long long throughout when there are multiple products with multiple data types 
+
+## 266A Stones on the Table (rating 800, strings, implementation)
+- Answer = number of positions where `s[i] == s[i + 1]`. A run of k equal stones needs k - 1 removals. Loop to `i + 1 < (int)s.size()` so `s[i + 1]` stays inside the string, and no special case is needed for n = 1.
+- `cin >> n >> s;` reads `n`, then `s`. `>>` skips spaces and newlines, reads until whitespace, and the variable's type decides what is read. So input on separate lines works.
+- `getline(cin, s)` reads a whole line, spaces included. After `cin >> n`, a leftover newline remains, so put `cin.ignore();` before `getline`. Use `cin >>` for single words and numbers, `getline` only when a line has spaces.
+- STL version: `s.erase(unique(s.begin(), s.end()), s.end());` squeezes equal neighbours, so answer = old length - new length. `unique` compares only neighbours and doesn't shrink the string by itself. `auto` lets the compiler deduce the iterator type.
+- Both versions are O(n) time and O(1) space, which is optimal. Initialise `int count = 0;`, and remember `ios::sync_with_stdio(false); cin.tie(nullptr);` speeds up input and output (spelt `stdio`, not `studio`).
