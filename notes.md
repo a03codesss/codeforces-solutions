@@ -155,3 +155,9 @@ int main()
 - `getline(cin, s)` reads a whole line, spaces included. After `cin >> n`, a leftover newline remains, so put `cin.ignore();` before `getline`. Use `cin >>` for single words and numbers, `getline` only when a line has spaces.
 - STL version: `s.erase(unique(s.begin(), s.end()), s.end());` squeezes equal neighbours, so answer = old length - new length. `unique` compares only neighbours and doesn't shrink the string by itself. `auto` lets the compiler deduce the iterator type.
 - Both versions are O(n) time and O(1) space, which is optimal. Initialise `int count = 0;`, and remember `ios::sync_with_stdio(false); cin.tie(nullptr);` speeds up input and output (spelt `stdio`, not `studio`).
+
+## 118A String Tasks (rating 800, strings, implementation, STL)
+- `remove_if` shuffles the letters I keep to the front and returns where they stop. It does not shorten the string.
+- `erase(marker, s.end())` throws away everything from the marker to the end.
+- Together: shuffle the keepers left, then cut off the extra end.
+
