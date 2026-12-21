@@ -161,3 +161,12 @@ int main()
 - `erase(marker, s.end())` throws away everything from the marker to the end.
 - Together: shuffle the keepers left, then cut off the extra end.
 
+## 69A Young Physicist (rating 1000, math, implementation)
+- Equilibrium needs the x, y and z sums to each be 0. A combined total of 0 can hide forces that don't cancel (`1 0 0` and `0 -1 0`), so keep `sumX`, `sumY`, `sumZ`.
+- No arrays needed: read each force into plain `x, y, z`, add them to the sums, and reuse the variables. Declare sums as `int sumX = 0, ...`, because an uninitialised variable holds garbage.
+- Signed `int` range: about -2.1 x 10^9 to 2.1 x 10^9 (-2^31 to 2^31 - 1). Here each part is -100 to 100 and n is at most 100, so a sum stays within ±10,000, and `int` is safe. Use `long long` if sums can pass 2 x 10^9.
+- `cin >> x` reads negative numbers correctly, and `+=` of a negative number subtracts.
+- Operator precedence: `<<` binds tighter than `? :`, so wrap the ternary in brackets: `cout << (cond ? "YES" : "NO") << "\n";`. Without them, `cout << cond` runs first and `"NO" << "\n"` causes an error.
+- Write a condition fully: `sumX == 0 && sumY == 0 && sumZ == 0`. Don't write `cout << sumX == 0 && ...`, and variable names can't contain spaces (`sumX`, not `sum X`).
+- No prompt text like "Enter x". Extra output gives Wrong Answer.
+- Time O(n), space O(1).
