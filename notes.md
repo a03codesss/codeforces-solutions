@@ -170,3 +170,15 @@ int main()
 - Write a condition fully: `sumX == 0 && sumY == 0 && sumZ == 0`. Don't write `cout << sumX == 0 && ...`, and variable names can't contain spaces (`sumX`, not `sum X`).
 - No prompt text like "Enter x". Extra output gives Wrong Answer.
 - Time O(n), space O(1).
+
+## 734A Anton and Danik (rating 800, STL, string)
+- `count` is in `<algorithm>`.
+
+```cpp
+count(first, last, value);
+```
+
+- `first`: where to start looking (`s.begin()`).
+- `last`: where to stop, one past the end (`s.end()`, not included).
+- `value`: the item to count.
+- Returns how many elements in the range are equal to `value`.
