@@ -19,4 +19,4 @@ Solving one problem a day in C++.
 | 13 | 19-12-2026 | 118A String Tasks | 800 | string, implementation, STL, algorithm, cctype | 1 | [118A_string_tasks.cpp](118A_string_tasks.cpp) |
 | 14 | 21-12-2026 | 69A Young Physicist | 800 | math, running sums, implementation | 1 | [69A_young_physicist.cpp](69A_young_physicist.cpp) |
 | 15 | 28-12-2026 | 634A Anton & Danik | 800 | string, count function, STL | 1 | [734A_anton_and_danik.cpp](734A_anton_and_danik.cpp) |
-
+| 16 | 30-12-2026 | 791A Bear & Big Brother | 800 | loop, basic, implementation | 1 | [791A_bear_and_big_brother.cpp]{791A_bear_and_big_brother.cpp) |
